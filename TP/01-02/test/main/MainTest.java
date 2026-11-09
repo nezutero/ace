@@ -120,10 +120,8 @@ public class MainTest {
         assertEquals(4, resultatRecherche);
     }
 
-    // generer aleatoirement des tests
-    // Main.recherche
     @Test
-    public void recherche_aleatoire() {
+    public void recherche_aleatoire_non_trie() {
         for (int i = 0; i < 1000; i++) {
             int n = ACX.genererEntierAleatoire(0, 20);
             int[] t = ACX.genererTableauAleatoire(n, 0, 10);
@@ -133,12 +131,12 @@ public class MainTest {
 
             if (resultatRecherche == -1) {
                 for (int j = 0; j < t.length; j++) {
-                    assertNotEquals(cherche, t[j]);
+                    assertEquals(cherche, t[j]);
                 }
             } else {
-                assertEquals(cherche, t[resultatRecherche]);
+                assertNotEquals(cherche, t[resultatRecherche]);
                 for (int j = 0; j < resultatRecherche; j++) {
-                    assertNotEquals(cherche, t[j]);
+                    assertEquals(cherche, t[j]);
                 }
             }
         }
@@ -216,7 +214,7 @@ public class MainTest {
     }
 
     @Test
-    public void recherche2_commeRecherche() {
+    public void recherche_aleatoire_trie() {
         for (int i = 0; i < 1000; i++) {
             int n = ACX.genererEntierAleatoire(0, 20);
             int[] t = ACX.genererTableauAleatoire(n, 0, 10);

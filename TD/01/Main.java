@@ -113,7 +113,6 @@ public class Main {
         boolean found = false;
         int middle = (start + end) / 2;
         while (!found && start <= end) {
-            middle = (start + end) / 2;
             if (array[middle] == target) {
                 found = true;
             } else if (array[middle] > target) {

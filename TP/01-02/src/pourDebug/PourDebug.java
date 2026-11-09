@@ -5,7 +5,7 @@ public class PourDebug {
     // Recherche qui sort de la boucle dès que l'index est trouvé
     public static int recherche(int cherche, int[] t) {
         boolean trouve = false;
-        int index = -1; // err #1 : l'index doit être égal à -1 par défaut, selon les tests
+        int index = -1; // l'index doit être égal à -1 par défaut, selon les tests
         int i = 0;
         while (i < t.length && !trouve) {
             if (t[i] == cherche) { // la syntaxe n'était pas propre : les « {} » manquaient
